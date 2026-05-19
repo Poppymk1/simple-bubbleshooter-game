@@ -1,0 +1,53 @@
+# Simple Bubble Shooter Simulation (Assembly Language)
+
+A basic console-based simulation of a bubble shooter game written in 8086 Assembly Language.  
+The program demonstrates simple output handling, loops, and interrupt usage.
+
+---
+
+## Features
+- Displays a title message
+- Prints a row of bubbles
+- Waits for user input (simulated "shoot")
+- Displays shooting animation using characters
+- Ends with a "Game Over" message
+
+---
+
+## Concepts Used
+- 8086 Assembly Language
+- Interrupt handling (INT 21h)
+- Loops (CX register)
+- Character output using registers
+- Basic console simulation
+
+---
+
+## How It Works
+1. Program displays a title message  
+2. Prints bubbles (`O`) on screen  
+3. Waits for user key press  
+4. Simulates shooting using `*` animation  
+5. Displays "Target Hit! Game Over." message  
+
+---
+
+## How to Run
+Use an 8086 emulator like:
+- DOSBox
+- EMU8086
+
+Steps:
+1. Load the `.asm` file in the emulator  
+2. Assemble and run the program  
+3. Follow on-screen instructions  
+
+---
+
+## Language
+- Assembly (8086)
+
+---
+
+## Author
+Poppy's Project – Assembly Language Simulation
